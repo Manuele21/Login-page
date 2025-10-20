@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Login</title>
+</head>
+<body>
+
+  <div class="wrapper">
+    <input type="radio" name="toggle" id="login" checked>
+    <input type="radio" name="toggle" id="signup">
+    <input type="radio" name="toggle" id="forgot">
+
+    <form action="#" class="form login">
+      <h2>LOGIN</h2>
+
+      <div class="input-box">
+        <input type="email" placeholder="address@gmail.com" required>
+        <i class='bx bxs-envelope'></i>
+      </div>
+
+      <div class="input-box">
+        <input type="password" placeholder="Password" required>
+        <i class='bx bxs-lock-alt'></i>
+      </div>
+
+      <div class="rempsw">
+        <label><input class="checkbox" type="checkbox">Remember me</label>
+        <label for="forgot" class="Forgot_Password">Forgot Password?</label>
+      </div>
+
+      <button type="submit" class="btn_main">Sign In</button>
+
+      <div class="switch">
+        <p>Don't have an account? <label for="signup">Sign Up</label></p>
+      </div>
+    </form>
+
+    <form action="#" class="form signup">
+      <h2>REGISTER</h2>
+
+      <div class="input-box">
+        <input type="email" placeholder="address@gmail.com" required>
+        <i class='bx bxs-envelope'></i>
+      </div>
+
+      <div class="input-box">
+        <input type="password" placeholder="Password" required>
+        <i class='bx bxs-lock-alt'></i>
+      </div>
+
+      <div class="input-box">
+        <input type="password" placeholder="Confirm password" required>
+        <i class='bx bxs-lock-alt'></i>
+      </div>
+
+      <button type="submit" class="btn_main">Create Account</button>
+
+      <div class="switch">
+        <p>Already have an account? <label for="login">Log In</label></p>
+      </div>
+    </form>
+
+    <form action="#" class="form forgot">
+      <h2>RESET PASSWORD</h2>
+
+      <p class="info">Enter your email to reset your password.</p>
+
+      <div class="input-box">
+        <input type="email" placeholder="address@gmail.com" required>
+        <i class='bx bxs-envelope'></i>
+      </div>
+
+      <button type="submit" class="btn_main">Send Reset Link</button>
+
+      <div class="switch">
+        <p>Back to <label for="login">Login</label></p>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
